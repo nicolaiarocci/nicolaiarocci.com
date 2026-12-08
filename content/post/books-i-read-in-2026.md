@@ -16,6 +16,12 @@ The usual scoring system applies:
 * Five stars is pretty much unheard of.
 
 
+### Solaris, Stanislaw Lem
+
+★★★★☆
+
+The possibly sentient, living ocean of Solaris is such a brilliant idea. But what’s even more brilliant is that Solaris is less about an alien planet than about the limits of our own minds. The ocean doesn't talk to us and remains inscrutable despite the decades of research. It only reacts, and every attempt to understand it ends up saying more about the people studying it than about the ocean itself. The long chapters on "Solaristics", a century of theories, schools and quarrels that lead nowhere, can feel heavy (they did for me), but they're the point: alien intelligence could very well be outside of our comprehension. 
+
 ### Homage to Catalonia, George Orwell
 
 ★★★★☆
