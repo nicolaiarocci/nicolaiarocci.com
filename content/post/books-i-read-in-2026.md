@@ -16,6 +16,12 @@ The usual scoring system applies:
 * Five stars is pretty much unheard of.
 
 
+### Life among the savages, Shirley Jackson 
+
+★★★☆☆
+
+This volume showcases the comic and domestic side of Shirley Jackson, author of _The Lottery_, _ The Haunting of Hill House_, and more. In this memoir, Jackson recounts family life in Vermont with her husband and young children. She describes everyday life through the same lens that, elsewhere, provokes unease. In the publisher’s blurb, the book is described as a gateway into the world of a very domestic witch. According to the same blurb, the line between the comic and the unsettling sometimes depends solely on the balance of the ingredients, and that’s surely true in Jackson's case. At a few points in this book, horror is truly one word away.
+
 ### Solaris, Stanislaw Lem
 
 ★★★★☆
