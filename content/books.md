@@ -9,35 +9,36 @@ This is a partial list of the books I have read. I have it both to jog my memory
 
 ### 2026
 
-* Life among the savages, Shirley Jackson ★★★☆☆
-* Solaris, Stanislaw Lem ★★★★☆
-* Homage to Catalonia, George Orwell ★★★★☆
-* Flesh, David Szalay ★★★★☆
-* The secret garden, Frances Hodgson Burnet ★★★☆☆
-* The great Gatsby, F. Scott Fitzgerald ★★★★★
-* Custer, Larry McMurtry ★☆☆☆☆
-* Crazy Horse, Larry McMurtry ★★★☆☆
-* A very easy death, Simone de Beauvoir ★★★★★
-* The italian dream, Alec Ross ★★★☆☆
-* I benandanti, Carlo Ginzburg ★★★☆☆
-* Parallel lines, Edward St Aubyn ★★★★★
-* The brotherood of the grape, John Fante ★★★★☆
-* Kraftwerk: Future Music from Germany, Uwe Schütte ★★★☆☆
-* Arabia Felix, Thorkild Hansen ★★★★☆
-* The gambler, Fëdor Dostoevskij ★★★★★
-* Fight Oligarchy, Bernie Sanders ★★★☆☆
-* Within the walls, Giorgio Bassani ★★★☆☆
-* Saltblood, Francesca De Tores ★★★☆☆
-* Portnoy's complaint, Philip Roth ★★★★★
-* Il segreto del Bosco Vecchio, Dino Buzzati ★★★★★
-* Lettere luterane, Pier Paolo Pasolini ★☆☆☆☆
-* The hunting gun, Inoue Yasushi ★★★☆☆
-* Una ballata del mare salato, Hugo Pratt ★★☆☆☆
-* Varie cose sulle sequoie e sul tempo, Jón Kalman Stefánsson ★★★☆☆
-* La giusta distanza dal male, Giorgia Protti ★★★★★
-* Lone Wolf, Adam Weymouth ★★★★☆
-* Jens Munk, Thorkild Hansen ★★★★☆
-* Il caso Bramard, Davide Longo ★★★☆☆
+* [Angel Down](/books-i-read-in-2026/#angel-down-daniel-kraus), Daniel Kraus ★★★★☆ 
+* [Life among the savages](/books-i-read-in-2026/#life-among-the-savages-shirley-jackson), Shirley Jackson ★★★☆☆
+* [Solaris](/books-i-read-in-2026/#solaris-stanislaw-lem), Stanislaw Lem ★★★★☆
+* [Homage to Catalonia](/books-i-read-in-2026/#homage-to-catalonia-george-orwell), George Orwell ★★★★☆
+* [Flesh](/books-i-read-in-2026/#flesh-david-szalay), David Szalay ★★★★☆
+* [The secret garden](/books-i-read-in-2026/#the-secret-garden-frances-h-burnett), Frances Hodgson Burnett ★★★☆☆
+* [The great Gatsby](/books-i-read-in-2026/#the-great-gatsby-f-scott-fitzgerald), F. Scott Fitzgerald ★★★★★
+* [Custer](/books-i-read-in-2026/#custer-larry-mcmurtry), Larry McMurtry ★☆☆☆☆
+* [Crazy Horse](/books-i-read-in-2026/#crazy-horse-larry-mcmurtry), Larry McMurtry ★★★☆☆
+* [A very easy death](/books-i-read-in-2026/#a-very-easy-death-simone-de-beauvoir), Simone de Beauvoir ★★★★★
+* [The italian dream](/books-i-read-in-2026/#the-italian-dream-alec-ross), Alec Ross ★★★☆☆
+* [I benandanti](/books-i-read-in-2026/#i-benandanti-carlo-ginzburg), Carlo Ginzburg ★★★☆☆
+* [Parallel lines](/books-i-read-in-2026/#parallel-lines-edward-st-aubyn), Edward St Aubyn ★★★★★
+* [The brotherhood of the grape](/books-i-read-in-2026/#the-brotherhood-of-the-grape-john-fante), John Fante ★★★★☆
+* [Kraftwerk: Future Music from Germany](/books-i-read-in-2026/#kraftwerk-future-music-from-germany-uwe-schütte), Uwe Schütte ★★★☆☆
+* [Arabia Felix](/books-i-read-in-2026/#arabia-felix-thorkild-hansen), Thorkild Hansen ★★★★☆
+* [The gambler](/books-i-read-in-2026/#the-gambler-fëdor-dostoevskij), Fëdor Dostoevskij ★★★★★
+* [Fight Oligarchy](/books-i-read-in-2026/#fight-oligarchy-bernie-sanders), Bernie Sanders ★★★☆☆
+* [Within the walls](/books-i-read-in-2026/#within-the-walls-giorgio-bassani), Giorgio Bassani ★★★☆☆
+* [Saltblood](/books-i-read-in-2026/#saltblood-francesca-de-tores), Francesca De Tores ★★★☆☆
+* [Portnoy's complaint](/books-i-read-in-2026/#portnoys-complaint-philip-roth), Philip Roth ★★★★★
+* [Il segreto del Bosco Vecchio](/books-i-read-in-2026/#il-segreto-del-bosco-vecchio-dino-buzzati), Dino Buzzati ★★★★★
+* [Lettere luterane](/books-i-read-in-2026/#lettere-luterane-pier-paolo-pasolini), Pier Paolo Pasolini ★☆☆☆☆
+* [The hunting gun](/books-i-read-in-2026/#the-hunting-gun-inoue-yasushi), Inoue Yasushi ★★★☆☆
+* [Una ballata del mare salato](/books-i-read-in-2026/#una-ballata-del-mare-salato-hugo-pratt), Hugo Pratt ★★☆☆☆
+* [Varie cose sulle sequoie e sul tempo](/books-i-read-in-2026/#varie-cose-sulle-sequoie-e-sul-tempo-jón-kalman-stefánsson), Jón Kalman Stefánsson ★★★☆☆
+* [La giusta distanza dal male](/books-i-read-in-2026/#la-giusta-distanza-dal-male-giorgia-protti), Giorgia Protti ★★★★★
+* [Lone Wolf](/books-i-read-in-2026/#lone-wolf-adam-weymouth), Adam Weymouth ★★★★☆
+* [Jens Munk](/books-i-read-in-2026/#jens-munk-thorkild-hansen), Thorkild Hansen ★★★★☆
+* [Il caso Bramard](/books-i-read-in-2026/#il-caso-bramard-davide-longo), Davide Longo ★★★☆☆
 
 ### 2025
 
